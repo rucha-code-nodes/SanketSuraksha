@@ -1,0 +1,43 @@
+.btn-component {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Primary Blue */
+.btn-primary {
+  background-color: var(--primary-blue);
+  color: white;
+}
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+/* Danger Red */
+.btn-danger {
+  background-color: var(--emergency-red);
+  color: white;
+}
+.btn-danger:hover {
+  background-color: #c9302c;
+  transform: translateY(-2px);
+}
+
+/* Outline Style */
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+}
+.btn-outline:hover {
+  background-color: var(--primary-blue);
+  color: white;
+}

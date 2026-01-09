@@ -1,0 +1,68 @@
+.emergency-card {
+  background: var(--bg-card);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.emergency-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.emergency-card.highlight {
+  border: 2px solid #E0B0FF; /* Soft Purple Border for Women's Helpline */
+  background: #F8F4FF;
+}
+
+.ec-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.ec-title {
+  font-size: 1.1rem;
+  color: var(--text-main);
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.ec-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.ec-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-body);
+  margin-bottom: 15px;
+}
+
+.ec-call-btn {
+  background-color: var(--primary-blue);
+  color: white;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.ec-call-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+/* If the card is highlighted, maybe make the button purple? */
+.emergency-card.highlight .ec-call-btn {
+  background-color: #9B59B6;
+}
+.emergency-card.highlight .ec-call-btn:hover {
+  background-color: #8E44AD;
+}

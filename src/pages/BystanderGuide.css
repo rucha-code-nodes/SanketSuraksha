@@ -1,0 +1,129 @@
+.guide-page {
+  padding: 40px 0 80px 0;
+}
+
+.guide-header {
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.guide-header h1 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+}
+
+/* --- Steps Grid --- */
+.steps-section {
+  margin-bottom: 60px;
+}
+
+.steps-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.step-card {
+  background: var(--bg-card);
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+  position: relative;
+  border-top: 4px solid var(--primary-blue);
+}
+
+.step-number {
+  background-color: var(--primary-blue);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin: 0 auto 15px auto;
+}
+
+/* --- Scenarios --- */
+.scenarios-section {
+  background-color: #E8F5E9; /* Very light green for safety vibes */
+  padding: 40px;
+  border-radius: 16px;
+  margin-bottom: 60px;
+}
+
+.scenarios-section h2 {
+  color: #2E7D32; /* Green text */
+  text-align: center;
+}
+
+.scenario-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.scenario-item {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.scenario-item .emoji {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* --- Do's and Don'ts --- */
+.dos-donts-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.list-column {
+  flex: 1;
+  min-width: 300px;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.list-column h3 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.list-column ul {
+  padding-left: 20px;
+}
+
+.list-column li {
+  margin-bottom: 10px;
+}
+
+/* Specific Colors */
+.do {
+  background-color: #F1F8E9; /* Light Green */
+  border: 1px solid #C5E1A5;
+}
+.do h3 { color: #33691E; }
+
+.dont {
+  background-color: #FFEBEE; /* Light Red */
+  border: 1px solid #FFCDD2;
+}
+.dont h3 { color: #C62828; }

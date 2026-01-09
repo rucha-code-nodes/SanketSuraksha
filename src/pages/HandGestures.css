@@ -1,0 +1,43 @@
+.gestures-page {
+  padding: 40px 0 80px 0;
+  min-height: 80vh; /* Ensures footer stays down */
+}
+
+.gestures-header {
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gestures-header h1 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.gestures-header p {
+  font-size: 1.2rem;
+  color: var(--text-body);
+}
+
+/* The Grid Layout */
+.gestures-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .gestures-header h1 {
+    font-size: 2rem;
+  }
+  
+  .gestures-grid {
+    grid-template-columns: 1fr; /* Stack cards on mobile */
+    padding: 0 10px;
+  }
+}

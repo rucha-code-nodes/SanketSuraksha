@@ -1,0 +1,81 @@
+.about-page {
+  padding: 60px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.about-card {
+  background: var(--bg-card);
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-card h1 {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--text-body);
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+.about-content section {
+  margin-bottom: 30px;
+}
+
+.about-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.about-content ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  color: var(--text-body);
+}
+
+.about-content li {
+  margin-bottom: 10px;
+}
+
+/* Disclaimer Box */
+.disclaimer {
+  background-color: #FFF3E0; /* Light Orange/Yellow */
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 5px solid #FFB74D;
+  margin-top: 40px;
+}
+
+.disclaimer h3 {
+  color: #E65100;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.disclaimer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .about-card {
+    padding: 30px 20px;
+  }
+  
+  .about-card h1 {
+    font-size: 2rem;
+  }
+}
