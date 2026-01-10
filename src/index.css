@@ -175,3 +175,15 @@ a {
     padding: 0 16px;
   }
 }
+
+body {
+  font-family: 'Inter', sans-serif; /* Clean reading font */
+  background-color: var(--bg-main);
+  color: var(--text-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif; /* Modern, friendly headings */
+  color: var(--text-main);
+  letter-spacing: -0.5px; /* Makes big text look tighter and professional */
+}

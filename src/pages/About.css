@@ -1,81 +1,195 @@
+/* --- PAGE LAYOUT (Clean White Base) --- */
 .about-page {
-  padding: 60px 0;
-  display: flex;
-  justify-content: center;
+  width: 100%;
+  background-color: #FFFFFF;
+  color: var(--text-main);
 }
 
-.about-card {
-  background: var(--bg-card);
-  padding: 50px;
-  border-radius: 16px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
-  max-width: 800px;
+/* --- 1. HERO SECTION --- */
+.about-hero {
+  text-align: center;
+  padding: 80px 20px 40px 20px;
+  background-color: #FFFFFF;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  color: var(--primary-blue);
+  letter-spacing: -1.5px;
+  margin-bottom: 15px;
+  line-height: 1.1;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: #64748B;
+  font-weight: 500;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+.hero-line {
+  width: 60px;
+  height: 4px;
+  background-color: var(--primary-blue);
+  border-radius: 2px;
   margin: 0 auto;
 }
 
-.about-card h1 {
+/* --- 2. "WHY" SECTION --- */
+.why-section {
+  padding: 60px 0 80px 0;
+  background-color: #FFFFFF;
+}
+
+.why-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  /* Centers the content nicely so it doesn't stretch too wide */
+  max-width: 900px !important; 
+  margin: 0 auto; 
+}
+
+.why-icon {
+  background-color: #EFF6FF; /* Soft Blue Circle */
   color: var(--primary-blue);
-  font-size: 2.5rem;
+  min-width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Prevents icon from shrinking on mobile */
+  flex-shrink: 0; 
+}
+
+.why-content h2 {
+  font-size: 2rem;
+  color: #1E293B;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.why-content p {
+  font-size: 1.1rem;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* --- 3. MISSION SECTION (Grey Background) --- */
+.mission-section {
+  background-color: #F8FAFC;
+  padding: 100px 0;
+  border-top: 1px solid #F1F5F9;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.section-header {
   text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header h2 {
+  font-size: 2.2rem;
+  color: #1E293B;
   margin-bottom: 10px;
 }
 
-.subtitle {
+.section-header p {
+  color: #64748B;
+  font-size: 1.1rem;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* Modern Card Style */
+.mission-card {
+  background: #FFFFFF;
+  padding: 40px 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(0,0,0,0.04);
   text-align: center;
-  color: var(--text-body);
-  font-size: 1.2rem;
-  margin-bottom: 40px;
-  font-style: italic;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
 
-.about-content section {
-  margin-bottom: 30px;
+.mission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-color: rgba(37, 99, 235, 0.2);
 }
 
-.about-content h2 {
-  font-size: 1.5rem;
-  margin-bottom: 15px;
-  border-bottom: 2px solid #f0f0f0;
-  padding-bottom: 10px;
+.card-icon {
+  color: var(--primary-blue);
+  background: #EFF6FF;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px auto;
 }
 
-.about-content ul {
-  padding-left: 20px;
-  line-height: 1.8;
-  color: var(--text-body);
-}
-
-.about-content li {
+.mission-card h3 {
+  font-size: 1.4rem;
   margin-bottom: 10px;
+  color: #1E293B;
 }
 
-/* Disclaimer Box */
-.disclaimer {
-  background-color: #FFF3E0; /* Light Orange/Yellow */
-  padding: 20px;
-  border-radius: 8px;
-  border-left: 5px solid #FFB74D;
-  margin-top: 40px;
+.mission-card p {
+  color: #64748B;
+  line-height: 1.6;
 }
 
-.disclaimer h3 {
-  color: #E65100;
-  font-size: 1.2rem;
-  margin-bottom: 10px;
+/* --- 4. DISCLAIMER --- */
+.disclaimer-section {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #FFFFFF;
 }
 
-.disclaimer p {
-  margin: 0;
-  font-size: 0.95rem;
+.disclaimer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #FFF7ED; /* Soft Orange */
+  color: #C2410C;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
 
-/* Mobile Adjustments */
+.disclaimer-section p {
+  color: #94A3B8;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* --- MOBILE RESPONSIVE --- */
 @media (max-width: 768px) {
-  .about-card {
-    padding: 30px 20px;
+  .about-hero h1 { 
+    font-size: 2.2rem; 
   }
   
-  .about-card h1 {
-    font-size: 2rem;
+  .why-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .mission-card { 
+    padding: 30px 20px; 
   }
 }

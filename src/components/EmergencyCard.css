@@ -66,3 +66,20 @@
 .emergency-card.highlight .ec-call-btn:hover {
   background-color: #8E44AD;
 }
+
+/* REPLACE the old .gesture-card style with this */
+.gesture-card {
+  background-color: var(--bg-card);
+  border-radius: 16px; /* Rounder corners look friendlier */
+  border: 1px solid rgba(0,0,0,0.05); /* Almost invisible border */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); /* Very subtle shadow */
+  transition: all 0.3s ease; /* Smooth animation */
+  overflow: hidden;
+}
+
+/* The Magic Hover Effect */
+.gesture-card:hover {
+  transform: translateY(-8px); /* Moves up noticeably */
+  box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.15); /* Blue glow shadow */
+  border-color: rgba(37, 99, 235, 0.3); /* Blue border appears */
+}

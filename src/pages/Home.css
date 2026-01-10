@@ -1,132 +1,268 @@
-/* --- Hero Section --- */
+/* /* --- Home Page Container --- */
+.home-page {
+  width: 100%;
+  background-color: #FFFFFF;
+}
+
+/* --- 1. Hero Section (Modern Gradient) --- */
 .hero-section {
-  background-color: #E3F2FD; /* Very light blue (lighter than primary) */
-  padding: 80px 20px;
+  background: linear-gradient(135deg, #EFF6FF 0%, #FFFFFF 100%);
+  padding: 100px 20px 80px 20px;
   text-align: center;
-  border-bottom: 1px solid #dcdcdc;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional: Subtle background decoration circle */
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: rgba(37, 99, 235, 0.05);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Small Badge above title */
+.hero-badge {
+  display: inline-block;
+  background-color: #DBEAFE;
+  color: var(--primary-blue);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
 }
 
 .hero-content h1 {
-  font-size: 2.5rem;
-  color: var(--primary-blue);
-  margin-bottom: 15px;
+  font-size: 3.5rem;
+  color: #1E293B; /* Deep Navy */
+  margin-bottom: 20px;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
 }
 
 .hero-content p {
-  font-size: 1.2rem;
-  color: var(--text-body);
+  font-size: 1.25rem;
+  color: #64748B;
   max-width: 600px;
-  margin: 0 auto 30px auto;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
 }
 
-/* --- Buttons --- */
+/* --- Modern Buttons --- */
 .hero-buttons {
   display: flex;
   justify-content: center;
-  gap: 15px;
-  flex-wrap: wrap; /* Wraps on small mobiles */
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .btn {
-  display: inline-block;
-  padding: 12px 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* Space between text and icon */
+  padding: 14px 28px;
   font-size: 1rem;
   font-weight: 600;
-  border-radius: var(--border-radius);
+  border-radius: 50px; /* Pill Shape */
   text-decoration: none;
   transition: all 0.3s ease;
   cursor: pointer;
-  border: 2px solid transparent;
+  border: 1px solid transparent;
 }
 
 /* Primary Blue Button */
 .btn-primary {
   background-color: var(--primary-blue);
   color: white;
+  box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.3);
 }
 .btn-primary:hover {
+  transform: translateY(-2px);
   background-color: var(--primary-hover);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
 }
 
 /* Outline Button */
 .btn-outline {
-  background-color: transparent;
-  border: 2px solid var(--primary-blue);
-  color: var(--primary-blue);
+  background-color: white;
+  border-color: #E2E8F0;
+  color: #475569;
 }
 .btn-outline:hover {
-  background-color: var(--primary-blue);
-  color: white;
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+  background-color: #F8FAFC;
 }
 
 /* Danger Red Button */
 .btn-danger {
-  background-color: var(--emergency-red);
-  color: white;
+  background-color: #FFF1F2;
+  color: #BE123C;
+  border: 1px solid #FECDD3;
 }
 .btn-danger:hover {
-  background-color: #c9302c;
+  background-color: #BE123C;
+  color: white;
+  border-color: #BE123C;
 }
 
-/* --- Urgent Banner --- */
+/* --- 2. Urgent Banner (Floating Card) --- */
+.urgent-wrapper {
+  padding: 0 20px;
+  margin-top: -40px; /* Overlaps hero slightly for modern look */
+  position: relative;
+  z-index: 10;
+}
+
 .urgent-banner {
-  background-color: #FFF3F3; /* Very light red background */
-  padding: 40px 20px;
-  border-left: 5px solid var(--emergency-red);
-  margin-top: 20px;
+  background-color: #FFFFFF;
+  border-left: 6px solid #EF4444; /* Red accent line */
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px -10px rgba(0,0,0,0.1); /* Deep Shadow */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
-.urgent-content {
+.urgent-icon {
+  color: #EF4444;
+  background-color: #FEF2F2;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap; /* Responsive wrap */
-  gap: 20px;
+  justify-content: center;
+}
+
+.urgent-text {
+  flex: 1;
 }
 
 .urgent-text h2 {
-  color: var(--emergency-red);
-  font-size: 1.5rem;
+  color: #1E293B;
+  font-size: 1.4rem;
   margin-bottom: 5px;
 }
 
-/* --- Info Grid --- */
+.urgent-text p {
+  color: #64748B;
+  margin: 0;
+}
+
+/* --- 3. Info Section --- */
 .info-section {
-  padding: 60px 20px;
-  background-color: var(--bg-card);
+  padding: 100px 20px;
+  background-color: #FFFFFF;
+}
+
+.info-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.info-header h2 {
+  font-size: 2.2rem;
+  color: #1E293B;
+  margin-bottom: 10px;
+}
+
+.info-header p {
+  color: #64748B;
+  font-size: 1.1rem;
 }
 
 .info-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 30px;
-  margin-top: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .info-card {
-  background: var(--bg-main);
-  padding: 25px;
-  border-radius: var(--border-radius);
-  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  background: #FFFFFF;
+  padding: 40px 30px;
+  border-radius: 24px;
+  border: 1px solid #F1F5F9;
   text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  border-color: #E2E8F0;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
 }
 
 .info-card h3 {
-  color: var(--text-main);
+  color: #1E293B;
+  font-size: 1.25rem;
   margin-bottom: 10px;
 }
+
+.info-card p {
+  color: #64748B;
+  line-height: 1.6;
+}
+
+/* Icon Box Styles */
+.icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.icon-box.blue { background-color: #EFF6FF; color: var(--primary-blue); }
+.icon-box.red { background-color: #FEF2F2; color: #EF4444; }
+.icon-box.purple { background-color: #FAF5FF; color: #9333EA; }
 
 /* --- Mobile Adjustments --- */
 @media (max-width: 768px) {
   .hero-content h1 {
-    font-size: 2rem;
+    font-size: 2.5rem;
   }
   
-  .urgent-content {
+  .urgent-banner {
     flex-direction: column;
     text-align: center;
+    padding: 30px;
+  }
+  
+  .urgent-text {
+    width: 100%;
+  }
+  
+  .urgent-icon {
+    margin: 0 auto;
+  }
+  
+  .btn {
+    width: 100%; /* Full width buttons on mobile */
+    justify-content: center;
   }
 }
-
-
-

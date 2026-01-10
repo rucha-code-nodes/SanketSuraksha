@@ -1,21 +1,21 @@
-.gesture-card {
+ .gesture-card {
   background-color: var(--bg-card);
   border-radius: var(--border-radius);
-  overflow: hidden; /* Ensures image stays inside corners */
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Soft shadow for depth */
-  border: 1px solid #E1E8ED; /* Very subtle border */
+  overflow: hidden; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+  border: 1px solid #E1E8ED; 
   display: flex;
   flex-direction: column;
   transition: transform 0.2s ease;
-  height: 100%; /* Makes all cards same height in a grid */
+  height: 100%; 
 }
 
 .gesture-card:hover {
-  transform: translateY(-5px); /* Slight lift on hover */
-  box-shadow: 0 8px 16px rgba(74, 134, 232, 0.15); /* Blue glow on hover */
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 16px rgba(74, 134, 232, 0.15); 
 }
 
-/* Image Styling */
+
 .gesture-image-container {
   width: 100%;
   height: 220px;
@@ -28,10 +28,10 @@
 .gesture-img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Ensures image covers area without stretching */
+  object-fit: cover; 
 }
 
-/* Text Content Styling */
+
 .gesture-content {
   padding: 20px;
   display: flex;
@@ -48,7 +48,7 @@
 .gesture-meaning {
   font-size: 1rem;
   color: var(--text-main);
-  background-color: #E3F2FD; /* Light blue highlight */
+  background-color: #E3F2FD; 
   padding: 8px 12px;
   border-radius: 6px;
   border-left: 4px solid var(--primary-blue);
@@ -75,4 +75,22 @@
 
 .gesture-usage li {
   margin-bottom: 4px;
+}
+
+
+
+.gesture-card {
+  background-color: var(--bg-card);
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,0.05); 
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+
+.gesture-card:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.15); 
+  border-color: rgba(37, 99, 235, 0.3);
 }

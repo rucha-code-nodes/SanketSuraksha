@@ -1,43 +1,72 @@
+/* --- Page Layout --- */
 .gestures-page {
-  padding: 40px 0 80px 0;
-  min-height: 80vh; /* Ensures footer stays down */
+  width: 100%;
+  background-color: #FFFFFF; /* Clean White Canvas */
+  min-height: 100vh;
 }
 
-.gestures-header {
+/* --- 1. Hero Section (Modern & Big) --- */
+.gestures-hero {
   text-align: center;
-  margin-bottom: 50px;
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
+  padding: 80px 20px 60px 20px;
+  background-color: #FFFFFF;
 }
 
-.gestures-header h1 {
+.gestures-hero h1 {
   color: var(--primary-blue);
-  font-size: 2.5rem;
+  font-size: 3rem; /* Huge modern text */
+  letter-spacing: -1.5px; /* Tight, professional spacing */
   margin-bottom: 15px;
+  line-height: 1.1;
 }
 
-.gestures-header p {
-  font-size: 1.2rem;
-  color: var(--text-body);
+.gestures-hero p {
+  font-size: 1.25rem;
+  color: #64748B; /* Cool Grey */
+  font-weight: 500;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
 }
 
-/* The Grid Layout */
+/* The Blue Accent Line */
+.hero-line {
+  width: 60px;
+  height: 4px;
+  background-color: var(--primary-blue);
+  border-radius: 2px;
+  margin: 0 auto;
+}
+
+/* --- 2. The Content Grid --- */
+.gestures-content {
+  padding: 40px 0 100px 0;
+  background-color: #F8FAFC; /* Very light grey strip for contrast */
+  border-top: 1px solid #F1F5F9;
+}
+
 .gestures-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 30px;
+  /* Auto-fit makes it responsive: cards are at least 340px wide */
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); 
+  gap: 40px; /* Generous spacing between cards */
   justify-content: center;
 }
 
-/* Mobile Adjustments */
+/* --- Mobile Adjustments --- */
 @media (max-width: 768px) {
-  .gestures-header h1 {
-    font-size: 2rem;
+  .gestures-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .gestures-hero p {
+    font-size: 1.1rem;
   }
   
   .gestures-grid {
-    grid-template-columns: 1fr; /* Stack cards on mobile */
+    grid-template-columns: 1fr; /* Single column on phones */
+    gap: 30px;
     padding: 0 10px;
   }
 }
+
