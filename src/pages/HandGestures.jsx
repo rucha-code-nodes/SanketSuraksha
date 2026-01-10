@@ -2,6 +2,10 @@ import React from 'react';
 import GestureCard from '../components/GestureCard';
 import './HandGestures.css';
 import signalforhelp from '../assets/images/signal-for-help.png'
+import clenchedFist from '../assets/images/clenchedFist.png'
+import eyeContact from '../assets/images/eyeContact.png'
+import handOverMouth from '../assets/images/handOverMouth.png'
+import objectDrop from '../assets/images/objectDrop.png'
 
 const HandGestures = () => {
   
@@ -14,47 +18,39 @@ const HandGestures = () => {
       description: "A continuous hand gesture that can be used without a digital trace. It involves tucking the thumb into the palm and trapping it with the fingers.",
       usage: ["Domestic violence", "Abduction", "Coercive control"],
       // You will replace these image paths with real ones later
-      imageSrc: "signalforhelp" 
+      imageSrc: signalforhelp
     },
     {
       id: 2,
-      title: "Thumb-to-Palm SOS",
-      meaning: "I am being controlled or threatened.",
-      description: "A discreet signal where the thumb is pressed against the palm, often held low or hidden from the abuser's view.",
-      usage: ["Being followed", "Public transport harassment"],
-      imageSrc: "signalforhelp"
-    },
-    {
-      id: 3,
       title: "Hand Over Mouth",
       meaning: "I am not allowed to speak.",
       description: "Covering the mouth with the hand while making fearful eye contact. It signals that the person is being silenced forcibly.",
       usage: ["Forced presence", "Harassment situations"],
-      imageSrc: "signalforhelp"
+      imageSrc: handOverMouth
     },
     {
-      id: 4,
+      id: 3,
       title: "Repeated Eye Contact",
       meaning: "Something is wrong. I need help.",
       description: "Making intense, repeated eye contact with a bystander followed by a subtle head shake or look of fear.",
       usage: ["Crowded places", "When hands cannot move"],
-      imageSrc: "signalforhelp"
+      imageSrc: eyeContact
     },
     {
-      id: 5,
+      id: 4,
       title: "Intentional Object Drop",
       meaning: "Please notice me. I need assistance.",
       description: "Deliberately dropping keys, a bag, or a phone to create a noise and a pause, allowing a moment for intervention.",
       usage: ["Walking alone", "Being followed"],
-      imageSrc: "signalforhelp"
+      imageSrc: objectDrop
     },
     {
-      id: 6,
+      id: 5,
       title: "Clenched Fist",
       meaning: "I am under threat but cannot act.",
       description: "Holding a fist tight close to the body, often accompanied by a rigid or frozen posture.",
       usage: ["Immediate physical threat", "High-stress fear"],
-      imageSrc: "signalforhelp"
+      imageSrc: clenchedFist
     }
   ];
 
